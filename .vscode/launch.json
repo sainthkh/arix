@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Game",
+            "type": "cppvsdbg", // or "cppvsdbg" for Windows/MSVC
+            "request": "launch",
+            "program": "${workspaceFolder}/build/Debug/lang.exe",
+            "args": [
+                "data/test.arix"
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "externalConsole": false,
+            "preLaunchTask": "CMake: build"
+        }
+    ]
+}
