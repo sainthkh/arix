@@ -12,6 +12,7 @@ using std::stringstream;
 
 void runFile(string_view path);
 void runPrompt();
+void run(string source);
 
 int main(int argc, char *argv[])
 {
@@ -53,4 +54,8 @@ void runFile(string_view path)
 void runPrompt()
 {
     cout << "run prompt";
+}
+
+void run(string source)
+{
 }

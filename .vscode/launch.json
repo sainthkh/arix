@@ -2,13 +2,24 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Debug Game",
+            "name": "Debug Cli",
             "type": "cppvsdbg", // or "cppvsdbg" for Windows/MSVC
             "request": "launch",
-            "program": "${workspaceFolder}/build/Debug/lang.exe",
+            "program": "${workspaceFolder}/build/src/Debug/arix.exe",
             "args": [
                 "data/test.arix"
             ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "externalConsole": false,
+            "preLaunchTask": "CMake: build"
+        },
+        {
+            "name": "Run unit test",
+            "type": "cppvsdbg", // or "cppvsdbg" for Windows/MSVC
+            "request": "launch",
+            "program": "${workspaceFolder}/build/test/Debug/arixTest.exe",
+            "args": [],
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}",
             "externalConsole": false,
